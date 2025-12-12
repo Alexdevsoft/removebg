@@ -1,0 +1,5 @@
+{
+  "name": "Background Remover",
+  "description": "Uma ferramenta simples e poderosa para remover ou substituir fundos de imagens usando a IA do Remove bg.",
+  "requestFramePermissions": []
+}
